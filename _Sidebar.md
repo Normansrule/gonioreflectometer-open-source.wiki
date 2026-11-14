@@ -10,6 +10,7 @@
 - [CAD](CAD)
 - [Calibration](Calibration)
 - [3D scanning](3D-scanning)
+- [Rendering](Rendering)
 - [Software](Software)
 - [Commands](Commands)
 - [Build guide](Build-guide)
