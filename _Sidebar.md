@@ -11,6 +11,7 @@
 - [Calibration](Calibration)
 - [3D scanning](3D-scanning)
 - [Rendering](Rendering)
+- [XR training](XR-training)
 - [Software](Software)
 - [Commands](Commands)
 - [Build guide](Build-guide)
@@ -20,4 +21,4 @@
 - [Repository map](Repository-map)
 - [Paper](Paper)
 - [Bibliography](Bibliography)
-- Appendices: [A](Appendix-A-Measurement) · [B](Appendix-B-Reflectance-models) · [C](Appendix-C-Calibration-and-3D) · [D](Appendix-D-Standards-and-colour) · [E](Appendix-E-Hardware)
+- Appendices: [A](Appendix-A-Measurement) · [B](Appendix-B-Reflectance-models) · [C](Appendix-C-Calibration-and-3D) · [D](Appendix-D-Standards-and-colour) · [E](Appendix-E-Hardware) · [F](Appendix-F-Mixed-reality)
