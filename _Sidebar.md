@@ -15,6 +15,7 @@
 - [Derivations](Derivations)
 - [Physics twin](Physics-twin)
 - [Accessibility](Accessibility)
+- [Platforms](Platforms)
 - [Software](Software)
 - [Commands](Commands)
 - [Build guide](Build-guide)
