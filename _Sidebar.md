@@ -1,26 +1,37 @@
 <!-- generated from wiki/src/_Sidebar.md by tools/refs_bib.py - edit the source -->
 
-**OpenGonio**
+**OpenGonio** · [Home](Home)
 
-- [Home](Home)
+**Learn**
+
 - [How it works](How-it-works)
+- [Glossary](Glossary)
+- [Theory](Theory)
+- [Derivations](Derivations)
+- [Calibration](Calibration)
+
+**Build**
+
+- [Build guide](Build-guide)
 - [Machine](Machine)
 - [Hardware](Hardware)
 - [Tools and joins](Tools-and-joins)
 - [CAD](CAD)
-- [Calibration](Calibration)
+- [Test materials](Test-materials)
+
+**Use**
+
+- [Commands](Commands)
+- [Software](Software)
 - [3D scanning](3D-scanning)
 - [Rendering](Rendering)
 - [XR training](XR-training)
-- [Derivations](Derivations)
 - [Physics twin](Physics-twin)
-- [Accessibility](Accessibility)
+
+**Project**
+
 - [Platforms](Platforms)
-- [Software](Software)
-- [Commands](Commands)
-- [Build guide](Build-guide)
-- [Theory](Theory)
-- [Test materials](Test-materials)
+- [Accessibility](Accessibility)
 - [Extend](Extend)
 - [Repository map](Repository-map)
 - [Paper](Paper)
