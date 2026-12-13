@@ -25,6 +25,7 @@
 - [Software](Software)
 - [3D scanning](3D-scanning)
 - [Rendering](Rendering)
+- [Material passport](Material-passport)
 - [XR training](XR-training)
 - [Physics twin](Physics-twin)
 
